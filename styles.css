@@ -1,0 +1,14 @@
+.coroImage {
+    width: 100%;
+    height: 520px;
+    margin-top: 10px;
+}
+
+  footer {
+      background: #696969;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 7px;
+      font-size: 20px;
+    }
